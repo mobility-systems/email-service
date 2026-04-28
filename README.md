@@ -294,6 +294,6 @@ This must be available in the local Maven repository or a private artifact regis
 ---
 
 > [!WARNING]
-> **The `RESEND_API_KEY` environment variable must be set before starting
+> **The `RESEND_API_KEY` and `EMAIL_FROM` environment variables must be set before starting
 > the service. Without it, the application will fail on startup due to
 > `@NotBlank` validation on `EmailProperties`.**
